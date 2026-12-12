@@ -2,7 +2,7 @@
 
 <img width="100%" alt="Abhay Kumar — Building with code and curiosity" src="https://capsule-render.vercel.app/api?type=waving&amp;height=170&amp;color=gradient&amp;section=header&amp;reversal=true&amp;text=Abhay%20Kumar&amp;fontSize=45&amp;fontAlignY=25&amp;animation=fadeIn&amp;desc=Building%20with%20code%20and%20curiosity&amp;descSize=20&amp;descAlignY=50" />
 
-<img alt="B.Tech AI student, full-stack learner and open-source contributor" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=6C63FF&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=650&amp;lines=B.Tech+AI+Student;Learning+Full-Stack+Development;Open+Source+Contributor;Building+HeyTavo+and+QuizNova" />
+<img alt="B.Tech AI student, full-stack learner and open-source contributor" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=6C63FF&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=650&amp;lines=B.Tech+AI+Student;Learning+Full-Stack+Development;Open+Source+Contributor;Building+HeyTavo" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abhay9935-6C63FF?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27)](https://github.com/Abhay9935)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27)](https://www.linkedin.com/in/abhaykumar1304/)
@@ -21,8 +21,8 @@ const abhay = {
   location: "India",
   education: "B.Tech in Artificial Intelligence, Zenith School of AI",
   currently: ["Learning full-stack development", "Contributing to open source"],
-  projects: ["HeyTavo", "QuizNova"],
-  tools: ["JavaScript", "Python", "Django", "MySQL", "HTML", "CSS"],
+  projects: ["HeyTavo"],
+  tools: ["JavaScript", "Python", "HTML", "CSS"],
 };
 ```
 
