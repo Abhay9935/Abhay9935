@@ -8,38 +8,31 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27)](https://www.linkedin.com/in/abhaykumar1304/)
 [![Zulip](https://img.shields.io/badge/Zulip-Merged_PR-EA4335?style=for-the-badge&logo=zulip&logoColor=white&labelColor=1a1b27)](https://github.com/zulip/zulip/pull/40892)
 
-<img alt="Profile views counter" src="https://komarev.com/ghpvc/?username=Abhay9935&amp;label=Profile%20Views&amp;color=6C63FF&amp;style=flat-square" />
-
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+## About Me
 
-```javascript
-const abhay = {
-  location: "India",
-  education: "B.Tech in Artificial Intelligence, Zenith School of AI",
-  currently: ["Learning full-stack development", "Contributing to open source"],
-  projects: ["HeyTavo"],
-  tools: ["JavaScript", "Python", "HTML", "CSS"],
-};
-```
+I'm Abhay Kumar, a B.Tech student in Artificial Intelligence at Zenith School of AI, based in India. I learn by building full-stack applications and contributing to open source. 
 
-I'm a first-semester B.Tech AI student. I build projects to learn, like [HeyTavo](https://tavoworkbench.web.app/?screen=landing), which helps developers turn ideas into project plans. My first [merged Zulip PR](https://github.com/zulip/zulip/pull/40892) updated the error banner in Message Edit History.
+## Featured Project
 
-## 🐍 Contribution Snake
+**[HeyTavo](https://github.com/Abhay9935/heytavo)** · [Live demo](https://tavoworkbench.web.app/?screen=landing)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhay9935/Abhay9935/output/github-contribution-grid-snake-dark.svg" />
-    <img width="100%" alt="Animated snake across Abhay's GitHub contribution graph" src="https://raw.githubusercontent.com/Abhay9935/Abhay9935/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
+An AI-assisted developer mentoring workspace that helps turn app ideas into project blueprints and implementation plans. The project uses TypeScript, React, Vite, Node.js, Express, Firebase, and Gemini.
 
----
+## Open Source
 
-<div align="center">
-  <sub>Learning by building and contributing.</sub>
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=100&amp;section=footer" />
-</div>
+**[Zulip #40892](https://github.com/zulip/zulip/pull/40892) — merged:** Updated the error banner in Message Edit History.
+
+**[Oppia #28620](https://github.com/oppia/oppia/pull/28620) — proposed:** Return domain objects from the editable story API.
+
+## Technologies
+
+JavaScript · Python · HTML · CSS
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/abhaykumar1304/)
+
