@@ -19,6 +19,8 @@ An AI-assisted developer mentoring workspace that helps turn app ideas into proj
 - **[Zulip #40892](https://github.com/zulip/zulip/pull/40892) — merged:** Updated the error banner in Message Edit History.
 
 - **[Oppia #28620](https://github.com/oppia/oppia/pull/28620) — proposed:** Return domain objects from the editable story API.
+- **Zulip accessibility:** Reported issues [#40950](https://github.com/zulip/zulip/issues/40950), [#41004](https://github.com/zulip/zulip/issues/41004), [#41024](https://github.com/zulip/zulip/issues/41024), and [#41055](https://github.com/zulip/zulip/issues/41055).
+
 
 ## Technologies
 
