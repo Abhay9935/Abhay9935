@@ -22,7 +22,7 @@ An AI-assisted developer mentoring workspace that helps turn app ideas into proj
 
 ## Technologies
 
-JavaScript · TypeScript · Python · HTML · CSS
+JavaScript · Python · HTML · CSS
 
 ## Connect
 
