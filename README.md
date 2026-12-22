@@ -6,13 +6,19 @@ B.Tech AI student · Full-stack development · Open source
 
 I'm Abhay Kumar, a B.Tech student in Artificial Intelligence at Zenith School of AI, based in India. I learn by building full-stack applications and contributing to open source. 
 
-## Featured Project
+## Featured Projects
 
 **[HeyTavo](https://github.com/Abhay9935/heytavo)** · [Live demo](https://tavoworkbench.web.app/?screen=landing)
 
 An AI-assisted developer mentoring workspace that helps turn app ideas into project blueprints and implementation plans.
 
 **Stack:** TypeScript, React, Vite, Node.js, Express, Firebase, and Gemini.
+
+**Mailora** · In development
+
+A Gmail assistant I'm building to sort incoming mail, draft replies for review, and keep track of threads that need a follow-up.
+
+**Stack:** React, Hono, Cloudflare Workers, and D1.
 
 ## Open Source
 
