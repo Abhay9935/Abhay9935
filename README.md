@@ -14,7 +14,7 @@ An AI-assisted developer mentoring workspace that helps turn app ideas into proj
 
 **Stack:** TypeScript, React, Vite, Node.js, Express, Firebase, and Gemini.
 
-**Mailora** · In development
+**[Mailora](https://mailora-agent.pages.dev/#Integrations)** · In development
 
 A Gmail assistant I'm building to sort incoming mail, draft replies for review, and keep track of threads that need a follow-up.
 
