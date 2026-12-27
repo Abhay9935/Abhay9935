@@ -1,25 +1,38 @@
 # Abhay Kumar
 
-I build web apps that help people plan projects and stay on top of email. I’m studying Artificial Intelligence at Zenith School of AI in India, where I’m pursuing my B.Tech.
+B.Tech AI student · Full-stack development · Open source
 
-[LinkedIn](https://www.linkedin.com/in/abhaykumar1304/) · [Try HeyTavo](https://tavoworkbench.web.app/?screen=landing) · [Explore Mailora](https://mailora-agent.pages.dev/about)
+## About Me
 
-## Projects
+I'm Abhay Kumar, a B.Tech student in Artificial Intelligence at Zenith School of AI, based in India. I learn by building full-stack applications and contributing to open source. 
 
-### [HeyTavo](https://github.com/Abhay9935/heytavo) · Developer mentoring
+## Featured Projects
 
-How do you turn a rough app idea into a first build? HeyTavo helps developers outline the project, break it into steps and decide what to implement first.
+**[HeyTavo](https://github.com/Abhay9935/heytavo)** · [Live demo](https://tavoworkbench.web.app/?screen=landing)
 
-**Built with** TypeScript, React, Vite, Node.js, Express, Firebase and Gemini.
+An AI-assisted developer mentoring workspace that helps turn app ideas into project blueprints and implementation plans.
 
-### [Mailora](https://mailora-agent.pages.dev/about) · Gmail workspace
+**Stack:** TypeScript, React, Vite, Node.js, Express, Firebase, and Gemini.
 
-Mailora helps people find messages that need attention, review suggested replies and remember when to follow up. I’m working on reducing server requests with browser caching and keeping draft suggestions on the device where supported.
+**[Mailora](https://github.com/Abhay9935/MAILORA-AGENT)** · [In development](https://mailora-agent.pages.dev/#Integrations)
 
-**Built with** React, TypeScript, Hono, Cloudflare Workers and D1.
+A Gmail assistant I'm building to sort incoming mail, draft replies for review, and keep track of threads that need a follow-up.
 
-## Engineering interests
+**Stack:** React, Hono, Cloudflare Workers, and D1.
 
-- **Reliable email workflows** — Keep drafts intact when a connection drops and prevent duplicate sends when a request times out.
-- **On-device AI** — Give users a way to check suggested replies against the original message.
-- **Accessible interfaces** — Make common actions easy to find and use with a keyboard.
+## Open Source
+
+- **[Zulip #40892](https://github.com/zulip/zulip/pull/40892) — merged:** Updated the error banner in Message Edit History.
+
+- **[Oppia #28620](https://github.com/oppia/oppia/pull/28620) — proposed:** Return domain objects from the editable story API.
+- **Zulip accessibility:** Reported issues [#40950](https://github.com/zulip/zulip/issues/40950), [#41004](https://github.com/zulip/zulip/issues/41004), [#41024](https://github.com/zulip/zulip/issues/41024), and [#41055](https://github.com/zulip/zulip/issues/41055).
+
+
+## Technologies
+
+JavaScript · Python · HTML · CSS
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/abhaykumar1304/)
+
