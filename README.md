@@ -10,13 +10,13 @@ I'm Abhay Kumar, a B.Tech student in Artificial Intelligence at Zenith School of
 
 **[HeyTavo](https://github.com/Abhay9935/heytavo)** · [Live demo](https://tavoworkbench.web.app/?screen=landing)
 
-An AI-assisted developer mentoring workspace that helps turn app ideas into project blueprints and implementation plans.
+I built HeyTavo to help developers turn an app idea into a plan they can follow. It maps out the screens, APIs, and data model, then breaks the work into milestones. Developers can ask the AI assistant questions about their project and use its guidance to plan tests, review security, and prepare for deployment.
 
 **Stack:** TypeScript, React, Vite, Node.js, Express, Firebase, and Gemini.
 
 **[Mailora](https://github.com/Abhay9935/MAILORA-AGENT)** · [In development](https://mailora-agent.pages.dev/#Integrations)
 
-A Gmail assistant I'm building to sort incoming mail, draft replies for review, and keep track of threads that need a follow-up.
+I’m building Mailora to help Gmail users spot requests and deadlines, draft replies, and follow up when a conversation goes quiet. Users can check each suggested reply against the original email, edit it before sending, and set a reminder if nobody responds. On supported devices, Mailora can generate drafts directly in the browser.
 
 **Stack:** React, Hono, Cloudflare Workers, and D1.
 
